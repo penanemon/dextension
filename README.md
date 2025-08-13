@@ -1,4 +1,4 @@
-# Generating-Multiple-Hypotheses-for-3D-Human-Pose-Estimation-with-Mixture-Density-Network
+# undetectable
 
 **About**
 
@@ -34,7 +34,7 @@ year = {2019}
 
 Get this code:
 ```
-git clone https://github.com/chaneyddtt/Generating-Multiple-Hypotheses-for-3D-Human-Pose-Estimation-with-Mixture-Density-Network.git 
+git clone https://github.com/chaneyddtt/undetectable.git 
 ```
 Download the 2D detections of [Human3.6 dataset](https://github.com/una-dinosauria/3d-pose-baseline).
 
